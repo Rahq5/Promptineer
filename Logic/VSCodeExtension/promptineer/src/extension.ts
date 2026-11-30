@@ -15,7 +15,7 @@ export function activate(context: vscode.ExtensionContext) {
 // edit request: if your API has other json shape , change this line
 // vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
     const response = await fetch(url, {
-      method: 'POST',
+      method: 'GET',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ message: text }) // <<<<<<<<<<<<<
     });
