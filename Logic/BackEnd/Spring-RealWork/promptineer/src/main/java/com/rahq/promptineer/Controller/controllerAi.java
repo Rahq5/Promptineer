@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 
 import com.rahq.promptineer.DTO.UserPromptRequestDTO;
-import com.rahq.promptineer.DTO.modelPromptResponseDTO;
+import com.rahq.promptineer.DTO.ModelPromptResponseDTO;
 import com.rahq.promptineer.Service.SendToModelService;
 
 import org.springframework.web.bind.annotation.GetMapping;
@@ -70,9 +70,9 @@ public class controllerAi {
         
         System.out.println(dto);
 
-        modelPromptResponseDTO modelDTO = sendToModelService.sendMessage(dto);
+        ModelPromptResponseDTO modelDTO = sendToModelService.sendMessage(dto);
         
-        return ResponseEntity.ok(dto.toString());
+        return ResponseEntity.ok(modelDTO.toString());
     }
     
     
