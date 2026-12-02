@@ -7,6 +7,7 @@ import com.rahq.promptineer.DTO.UserPromptRequestDTO;
 
 
 public interface SendToModelService {
+    
 
     public ModelPromptResponseDTO sendMessage(UserPromptRequestDTO userPromptDTO);
 

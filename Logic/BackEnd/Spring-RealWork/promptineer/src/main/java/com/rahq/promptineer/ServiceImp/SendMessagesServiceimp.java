@@ -1,5 +1,6 @@
 package com.rahq.promptineer.ServiceImp;
 
+import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
 
 import com.rahq.promptineer.SystemPromptProvider;
@@ -8,8 +9,20 @@ import com.rahq.promptineer.DTO.ModelPromptResponseDTO;
 import com.rahq.promptineer.Service.SendToModelService;
 
 
+
 @Service 
 public class SendMessagesServiceimp implements SendToModelService{
+
+    private final ChatClient chatClient;  
+
+    
+    
+
+
+    public SendMessagesServiceimp(ChatClient chatClient) {
+        this.chatClient = chatClient;
+    }
+
 
     @Override
     public ModelPromptResponseDTO sendMessage(UserPromptRequestDTO userPromptDTO) {
@@ -35,19 +48,35 @@ public class SendMessagesServiceimp implements SendToModelService{
         //WARNING: when continues multi-spaces this will cause this validation to fail
         // example: sending this will be accepted ---> "beast          f     "
         String[] wordsCount = userPromptDTO.getUserPrompt().split(" ");
-
+        
         if (wordsCount.length<5) {
            
+            // it should throw an exception here 
             modelResponse.setModelResponse("ERROR: not enough words add more");
             return modelResponse;
+
         }else{
-            modelResponse.setModelResponse("all working GREAT JOB");
+
+            modelResponse.setModelResponse(submitPrompt(userPromptDTO));
             return modelResponse;
         }
 
         
 
         
+    }
+
+    // submit the user prompt only function
+    public String submitPrompt(UserPromptRequestDTO userPrompt){
+
+        String thing = this.chatClient.prompt()
+            .system(userPrompt.getSystemPrompt())
+            .user(userPrompt.getUserPrompt())
+            .call()     
+            .content();
+
+        System.out.println(thing);
+        return thing ;
     }
 
     

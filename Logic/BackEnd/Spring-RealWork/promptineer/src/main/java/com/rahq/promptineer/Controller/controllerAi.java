@@ -72,7 +72,7 @@ public class controllerAi {
 
         ModelPromptResponseDTO modelDTO = sendToModelService.sendMessage(dto);
         
-        return ResponseEntity.ok(modelDTO.toString());
+        return ResponseEntity.ok(modelDTO.getModelResponse().toString());
     }
     
     
