@@ -15,9 +15,9 @@ export function activate(context: vscode.ExtensionContext) {
 // edit request: if your API has other json shape , change this line
 // vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
     const response = await fetch(url, {
-      method: 'GET',
+      method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ message: text }) // <<<<<<<<<<<<<
+      body: JSON.stringify({ userPrompt: text }) // matches UserPromptRequestDTO.userPrompt
     });
 // ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -41,11 +41,8 @@ body: JSON.stringify({
 
 // edit response: the api should respond with this expected body
 // vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
-    const data = await response.json() as {
-      reply?: string; response?: string; text?: string;
-    };
-
-    return data.reply ?? data.response ?? data.text ?? JSON.stringify(data);
+    // The backend returns ResponseEntity<String>, so the body is plain text.
+    return await response.text();
   };
 
 // ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

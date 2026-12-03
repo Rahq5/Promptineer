@@ -15,10 +15,6 @@ public class SendMessagesServiceimp implements SendToModelService{
 
     private final ChatClient chatClient;  
 
-    
-    
-
-
     public SendMessagesServiceimp(ChatClient chatClient) {
         this.chatClient = chatClient;
     }
@@ -26,25 +22,14 @@ public class SendMessagesServiceimp implements SendToModelService{
 
     @Override
     public ModelPromptResponseDTO sendMessage(UserPromptRequestDTO userPromptDTO) {
-        
-        /*
-        missing things here
-
-        1. take user dto and add the system prompt to it 
-
-        2. add filtering when user prompt is less than 5 words
-            2.1. should never accept sentences less than 5 words
-            2.2. should never accept continous spaces like in "beast          f     "
-
-        3. if all valid then send prompts to model
-
-        4. return response to user 
-        */
        
+        // Define the object that going to carry over the model reponse 
        ModelPromptResponseDTO modelResponse = new ModelPromptResponseDTO();
 
+        //inject in the system prompt into request object
         userPromptDTO.setSystemPrompt(SystemPromptProvider.SYSTEM_PROMPT);
 
+        //Simple validtion point 
         //WARNING: when continues multi-spaces this will cause this validation to fail
         // example: sending this will be accepted ---> "beast          f     "
         String[] wordsCount = userPromptDTO.getUserPrompt().split(" ");
@@ -62,21 +47,17 @@ public class SendMessagesServiceimp implements SendToModelService{
         }
 
         
-
-        
     }
 
     // submit the user prompt only function
     public String submitPrompt(UserPromptRequestDTO userPrompt){
 
-        String thing = this.chatClient.prompt()
+        //send the request dto containing both of system and user's prompts, then return model response
+        return this.chatClient.prompt()
             .system(userPrompt.getSystemPrompt())
             .user(userPrompt.getUserPrompt())
             .call()     
             .content();
-
-        System.out.println(thing);
-        return thing ;
     }
 
     
