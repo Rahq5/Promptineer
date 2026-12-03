@@ -1,0 +1,42 @@
+<mxfile host="drawio" version="32.7.4">
+  <diagram id="code_promptineer_prompt_api" name="Code_promptineer_Prompt_API">
+    <mxGraphModel dx="1000" dy="700" grid="0" gridSize="10" page="1" pageScale="1" pageWidth="1500" pageHeight="520" background="#121212" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t1" value="Code_promptineer_Prompt_API" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=18;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="700" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="UserPromptRequestDTO&#10;[DTO] [@Data]&#10;- userPrompt: String&#10;- systemPrompt: String" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="200" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="controllerAi&#10;[@RestController]&#10;- sendToModelService: SendToModelService&#10;+ controllerAi(SendToModelService)&#10;+ askModelPrompt(dto): ResponseEntity&lt;String&gt;" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="520" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" value="ModelPromptResponseDTO&#10;[DTO] [@Data]&#10;- modelResponse: String" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="200" width="320" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="265" as="sourcePoint" />
+            <mxPoint x="460" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="265" as="sourcePoint" />
+            <mxPoint x="1120" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l7" value="Binds request body" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="346" y="241" width="108" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l8" value="Reads reply" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1017" y="241" width="66" height="14" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

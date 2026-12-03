@@ -1,0 +1,30 @@
+<mxfile host="drawio" version="32.7.4">
+  <diagram id="code_promptineer_enhancement_service" name="Code_promptineer_Enhancement_service">
+    <mxGraphModel dx="1000" dy="700" grid="0" gridSize="10" page="1" pageScale="1" pageWidth="1250" pageHeight="520" background="#121212" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t1" value="Code_promptineer_Enhancement_service" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=18;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="700" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="SendToModelService&#10;[interface]&#10;+ sendMessage(userPromptDTO): ModelPromptResponseDTO" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="460" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="SendMessagesServiceimp&#10;[@Service]&#10;- chatClient: ChatClient&#10;+ sendMessage(userPromptDTO): ModelPromptResponseDTO&#10;+ submitPrompt(userPrompt): String" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="640" y="200" width="500" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="300" as="sourcePoint" />
+            <mxPoint x="500" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l5" value="Implements" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="540" y="276" width="60" height="14" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

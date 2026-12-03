@@ -1,0 +1,85 @@
+<mxfile host="drawio" version="32.7.4">
+  <diagram id="component_promptineer_spring_boot_backend" name="Component_promptineer_Spring_Boot_backend">
+    <mxGraphModel dx="1000" dy="700" grid="0" gridSize="10" page="1" pageScale="1" pageWidth="1700" pageHeight="800" background="#121212" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t1" value="Component_promptineer_Spring_Boot_backend" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=18;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="50" width="700" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" value="Spring Boot backend [Java 25]&#10;Spring Boot 4.2 · REST API on port 8080" style="rounded=0;html=0;fillColor=none;dashed=1;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=12;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="60" y="140" width="1560" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="Prompt API&#10;[Spring MVC]&#10;controllerAi and the two DTOs" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="120" y="210" width="380" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" value="Enhancement service&#10;[Spring Service]&#10;Validates, injects prompt, calls model" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="620" y="210" width="380" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" value="System prompt provider&#10;[Spring Component]&#10;Holds the SYSTEM_PROMPT constant" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="210" width="380" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b6" value="ChatClient&#10;[Spring AI interface]&#10;Provided by Spring AI, not our code" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="120" y="480" width="380" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b7" value="Spring wiring&#10;[@Configuration]&#10;ChatClientConfig + ModelMapperConfig" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="620" y="480" width="380" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b8" value="App bootstrap&#10;[Spring Boot]&#10;PromptineerApplication.main()" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="480" width="380" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="265" as="sourcePoint" />
+            <mxPoint x="620" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000" y="265" as="sourcePoint" />
+            <mxPoint x="1120" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="810" y="320" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="810" y="420" />
+              <mxPoint x="310" y="420" />
+            </Array>
+            <mxPoint x="310" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="535" as="sourcePoint" />
+            <mxPoint x="500" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="535" as="sourcePoint" />
+            <mxPoint x="1000" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l14" value="Delegates" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="548" y="241" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l15" value="Reads constant" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1018" y="241" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l16" value="Calls model" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="700" y="396" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l17" value="Builds bean" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="527" y="511" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l18" value="Starts context" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1021" y="511" width="140" height="14" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

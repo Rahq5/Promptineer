@@ -1,0 +1,75 @@
+<mxfile host="drawio" version="32.7.4">
+  <diagram id="container_promptineer_promptineer" name="Container_promptineer_Promptineer">
+    <mxGraphModel dx="1000" dy="700" grid="0" gridSize="10" page="1" pageScale="1" pageWidth="1500" pageHeight="460" background="#121212" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t1" value="Container_promptineer_Promptineer" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=18;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="700" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="Developer&#10;[Person]&#10;Types a rough prompt" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="250" width="180" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="g3" value="Promptineer [Software system]&#10;Rewrites a prompt four ways" style="rounded=0;html=0;fillColor=none;dashed=1;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=12;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="300" y="170" width="840" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" value="Promptineer extension&#10;[TypeScript]&#10;Runs inside VS Code" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="340" y="240" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" value="Spring Boot backend&#10;[Java 25]&#10;REST API on port 8080" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="800" y="240" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b6" value="Anthropic Claude API&#10;[External system]&#10;Generates the rewrites" style="rounded=0;html=0;fillColor=#000000;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=11;strokeWidth=1.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="240" width="240" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="285" as="sourcePoint" />
+            <mxPoint x="340" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="265" as="sourcePoint" />
+            <mxPoint x="800" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="315" as="sourcePoint" />
+            <mxPoint x="640" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="270" as="sourcePoint" />
+            <mxPoint x="1200" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;jumpSize=10;strokeColor=#FFFFFF;endArrow=block;endFill=1;html=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1200" y="320" as="sourcePoint" />
+            <mxPoint x="1100" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l12" value="Types prompt" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="254" y="261" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l13" value="Sends request" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="666" y="241" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l14" value="Returns text" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="684" y="291" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l15" value="Calls model" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1117" y="246" width="140" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="l16" value="Answers" style="text;html=0;strokeColor=none;fillColor=none;fontColor=#FFFFFF;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1129" y="326" width="140" height="14" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
